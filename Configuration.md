@@ -4,9 +4,9 @@ Tide variables that users are encouraged to modify begin with the string `tide_`
 
 See the following sections for variable names and descriptions.
 
-### [General Variables][]
+### [General Variables](General-Variables.md)
 
 ### [Prompt Items][]
 
-[general variables]: General-Variables.md
+<!-- [general variables]: General-Variables.md -->
 [prompt items]: Prompt-Items.md

@@ -8,5 +8,5 @@ See the following sections for variable names and descriptions.
 
 ### [Prompt Items][]
 
-[general variables]: General%20Variables.md
-[prompt items]: Prompt%20Items.md
+[general variables]: wiki/General%20Variables.md
+[prompt items]: wiki/Prompt%20Items.md

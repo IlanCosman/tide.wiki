@@ -1,3 +1,13 @@
+<div align="center">
+
+<img
+  src="https://raw.githubusercontent.com/IlanCosman/tide-resources/master/images/logo.svg"
+  alt="Multi-Line_Right_Prompt.png"
+  width="400"
+/>
+
+</div>
+
 Welcome to the Tide wiki!
 
 In the spirit of open source, edits to the wiki are permitted without write access.

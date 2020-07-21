@@ -1,6 +1,6 @@
 ## Variable Naming
 
-Tide variables that users are encouraged to modify begin with the string `tide_`. Thus all variables will be denoted as `example_variable` but will actually be `tide_example_variable`.
+Variables in these sections will be denoted as `foo_bar` but will actually be `tide_[HEADER]_foo_bar`. Variables that do not conform to this standard will be written out in full.
 
 See the following sections for variable names and descriptions.
 

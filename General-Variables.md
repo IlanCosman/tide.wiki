@@ -1,6 +1,6 @@
-| Variable                         | Description                           |
-| -------------------------------- | ------------------------------------- |
-| tide_print_newline_before_prompt | print an empty line before the prompt |
+| Variable                         | Description                           | Type    |
+| -------------------------------- | ------------------------------------- | ------- |
+| tide_print_newline_before_prompt | print an empty line before the prompt | boolean |
 
 ## prompt_connection
 

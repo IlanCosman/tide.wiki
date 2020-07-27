@@ -3,7 +3,7 @@
 <img
   src="https://raw.githubusercontent.com/IlanCosman/tide-resources/master/images/logo.svg"
   alt="Multi-Line_Right_Prompt.png"
-  width="400"
+  width="480"
 />
 
 </div>

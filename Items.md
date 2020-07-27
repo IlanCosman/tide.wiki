@@ -1,14 +1,15 @@
-| Item                          | Description                      |
-| ----------------------------- | -------------------------------- |
-| [cmd_duration](#cmd_duration) | duration of the last run command |
-| [context](#context)           | user@hostname in ssh or root     |
-| [git_prompt](#git_prompt)     | git repository status            |
-| [jobs](#jobs)                 | presence of background jobs      |
-| [prompt_char](#prompt_char)   | prompt symbol;turns red on error |
-| [pwd](#pwd)                   | current directory                |
-| [status](#status)             | exit code of the last command    |
-| [time](#time)                 | current time                     |
-| [virtual_env](#virtual_env)   | python virtual environment       |
+| Item                          | Description                       |
+| ----------------------------- | --------------------------------- |
+| [cmd_duration](#cmd_duration) | duration of the last run command  |
+| [context](#context)           | user@hostname in ssh or root      |
+| [git_prompt](#git_prompt)     | git repository status             |
+| [jobs](#jobs)                 | presence of background jobs       |
+| [prompt_char](#prompt_char)   | prompt symbol;turns red on error  |
+| [pwd](#pwd)                   | current directory                 |
+| [status](#status)             | exit code of the last command     |
+| [time](#time)                 | current time                      |
+| [virtual_env](#virtual_env)   | python virtual environment        |
+| newline                       | add a new line to the prompt side |
 
 ### cmd_duration
 

@@ -14,7 +14,7 @@
 | Variable                        | Description                                               | Type    |
 | ------------------------------- | --------------------------------------------------------- | ------- |
 | items                           | order of items to print in the left prompt                | list    |
-| pad_items                       | add spaces to the ends of each prompt item                | boolean |
+| pad_items                       | add spaces to the ends of each item                       | boolean |
 | item_separator_same_color       | string to separate items with the same background color   | string  |
 | item_separator_diff_color       | string to separate items with different background colors | string  |
 | item_separator_same_color_color | color of the item_separator_same_color                    | color   |
@@ -28,7 +28,7 @@
 | Variable                        | Description                                               | Type    |
 | ------------------------------- | --------------------------------------------------------- | ------- |
 | items                           | order of items to print in the right prompt               | list    |
-| pad_items                       | add spaces to the ends of each prompt item                | boolean |
+| pad_items                       | add spaces to the ends of each item                       | boolean |
 | item_separator_same_color       | string to separate items with the same background color   | string  |
 | item_separator_diff_color       | string to separate items with different background colors | string  |
 | item_separator_same_color_color | color of the item_separator_same_color                    | color   |

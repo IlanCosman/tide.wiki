@@ -31,9 +31,9 @@
 
 Most of Tide's git capabilities are inherited from fish's built-in [fish_git_prompt][]. Modify those variables to configure tide's git prompt.
 
-| Variable | Description                             | Type  |
-| -------- | --------------------------------------- | ----- |
-| bg_color | background color of the git_prompt item | color |
+| Variable | Description                      | Type  |
+| -------- | -------------------------------- | ----- |
+| bg_color | background color of the git_item | color |
 
 ### jobs
 

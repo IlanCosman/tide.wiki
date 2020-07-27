@@ -6,9 +6,9 @@ See the following sections for variable names and descriptions.
 
 ### [General Variables][]
 
-### [Prompt Items][]
+### [Items][]
 
 You can take a look at the default configurations in `~/.config/fish/tide_theme/configure/configs` for inspiration.
 
 [general variables]: General-Variables
-[prompt items]: Prompt-Items
+[items]: Items

@@ -44,6 +44,14 @@ Most of Tide's git capabilities are inherited from fish's built-in [fish_git_pro
 | icon     | string to display when there are background jobs | string |
 | bg_color | background color of jobs item                    | color  |
 
+### os
+
+| Variable    | Description                                                | Type    |
+| ----------- | ---------------------------------------------------------- | ------- |
+| use_nearest | use the icon of a similar distro if yours isn't recognized | boolean |
+| color       | color of os item                                           | color   |
+| bg_color    | background color of os item                                | string  |
+
 ### prompt_char
 
 | Variable      | Description                                            | Type   |
@@ -91,4 +99,4 @@ Most of Tide's git capabilities are inherited from fish's built-in [fish_git_pro
 | icon         | icon to display in front of virtual_env item                                                                                           | string |
 | display_mode | Options are venvName and projectName. venvName is the virtual env directory, most often .venv. projectName is the directory above that | string |
 
-[fish_git_prompt]: https://fishshell.com/docs/current/cmds/fish_git_prompt.html
+[fish_git_prompt]: https://fishshell.com/docs/current/cmds/fish_git_prompt.htmls

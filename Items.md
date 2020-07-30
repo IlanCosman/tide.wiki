@@ -4,6 +4,7 @@
 | [context](#context)           | user@hostname in ssh or root      |
 | [git_prompt](#git_prompt)     | git repository status             |
 | [jobs](#jobs)                 | presence of background jobs       |
+| [os](#os)                     | current operating system          |
 | [prompt_char](#prompt_char)   | prompt symbol;turns red on error  |
 | [pwd](#pwd)                   | current directory                 |
 | [status](#status)             | exit code of the last command     |

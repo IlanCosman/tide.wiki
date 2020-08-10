@@ -1,16 +1,16 @@
-| Item                          | Description                       |
-| ----------------------------- | --------------------------------- |
-| [cmd_duration](#cmd_duration) | duration of the last run command  |
-| [context](#context)           | user@hostname in ssh or root      |
-| [git_prompt](#git_prompt)     | git repository status             |
-| [jobs](#jobs)                 | presence of background jobs       |
-| [os](#os)                     | current operating system          |
-| [prompt_char](#prompt_char)   | prompt symbol;turns red on error  |
-| [pwd](#pwd)                   | current directory                 |
-| [status](#status)             | exit code of the last command     |
-| [time](#time)                 | current time                      |
-| [virtual_env](#virtual_env)   | python virtual environment        |
-| newline                       | add a new line to the prompt side |
+| Item                          | Description                      |
+| ----------------------------- | -------------------------------- |
+| [cmd_duration](#cmd_duration) | duration of the last run command |
+| [context](#context)           | user@hostname in ssh or root     |
+| [git_prompt](#git_prompt)     | git repository status            |
+| [jobs](#jobs)                 | presence of background jobs      |
+| [os](#os)                     | current operating system         |
+| [prompt_char](#prompt_char)   | prompt symbol;turns red on error |
+| [pwd](#pwd)                   | current directory                |
+| [status](#status)             | exit code of the last command    |
+| [time](#time)                 | current time                     |
+| [virtual_env](#virtual_env)   | python virtual environment       |
+| newline                       | new line                         |
 
 ### cmd_duration
 
@@ -23,11 +23,13 @@
 
 ### context
 
-| Variable   | Description                                     | Type  |
-| ---------- | ----------------------------------------------- | ----- |
-| ssh_color  | color of the context item when in SSH           | color |
-| root_color | color of the context item when the user is root | color |
-| bg_color   | background color of the context item            | color |
+| Variable       | Description                                            | Type    |
+| -------------- | ------------------------------------------------------ | ------- |
+| ssh_color      | color of the context item when in SSH                  | color   |
+| root_color     | color of the context item when the user is root        | color   |
+| always_display | display context when not in SSH or root user           | boolean |
+| default_color  | color of the context item when not in SSH or root user | color   |
+| bg_color       | background color of the context item                   | color   |
 
 ### git_prompt
 

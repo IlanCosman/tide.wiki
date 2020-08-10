@@ -1,8 +1,8 @@
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/IlanCosman/tide-resources/master/images/logo.svg"
-  alt="Multi-Line_Right_Prompt.png"
+  src="https://raw.githubusercontent.com/IlanCosman/tide-resources/main/images/logo.svg"
+  alt="logo.svg"
   width="480"
 />
 

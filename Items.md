@@ -7,6 +7,7 @@
 | [os](#os)                     | current operating system         |
 | [prompt_char](#prompt_char)   | prompt symbol;turns red on error |
 | [pwd](#pwd)                   | current directory                |
+| [rust](#rust)                 | rust version number              |
 | [status](#status)             | exit code of the last command    |
 | [time](#time)                 | current time                     |
 | [virtual_env](#virtual_env)   | python virtual environment       |
@@ -53,7 +54,7 @@ Most of Tide's git capabilities are inherited from fish's built-in [fish_git_pro
 | ----------- | ---------------------------------------------------------- | ------- |
 | use_nearest | use the icon of a similar distro if yours isn't recognized | boolean |
 | color       | color of os item                                           | color   |
-| bg_color    | background color of os item                                | string  |
+| bg_color    | background color of os item                                | color   |
 
 ### prompt_char
 
@@ -76,6 +77,15 @@ Most of Tide's git capabilities are inherited from fish's built-in [fish_git_pro
 | color_dirs           | color of normal directories                                       | color   |
 | unwritable_icon      | symbol to display when the directory is not writable by the user  | string  |
 | bg_color             | background color of pwd item                                      | color   |
+
+### rust
+
+| Variable        | Description                                                 | Type    |
+| --------------- | ----------------------------------------------------------- | ------- |
+| verbose_version | Cut off -suffixes from version. "v1.30.0-beta" vs "v1.30.0" | boolean |
+| icon            | icon to display next to the rust version                    | string  |
+| color           | color of rust item                                          | color   |
+| bg_color        | background color of rust item                               | color   |
 
 ### status
 

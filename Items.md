@@ -42,11 +42,12 @@ Most of Tide's git capabilities are inherited from fish's built-in [fish_git_pro
 
 ### jobs
 
-| Variable | Description                                      | Type   |
-| -------- | ------------------------------------------------ | ------ |
-| color    | color of jobs item                               | color  |
-| icon     | string to display when there are background jobs | string |
-| bg_color | background color of jobs item                    | color  |
+| Variable | Description                                      | Type    |
+| -------- | ------------------------------------------------ | ------- |
+| icon     | string to display when there are background jobs | string  |
+| verbose  | print exact number of jobs                       | boolean |
+| color    | color of jobs item                               | color   |
+| bg_color | background color of jobs item                    | color   |
 
 ### os
 

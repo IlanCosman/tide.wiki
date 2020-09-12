@@ -61,11 +61,10 @@ Most of Tide's git capabilities are inherited from fish's built-in [fish_git_pro
 
 ## os
 
-| Variable    | Description                                                | Type    |
-| ----------- | ---------------------------------------------------------- | ------- |
-| bg_color    | background color of os item                                | color   |
-| color       | color of os item                                           | color   |
-| use_nearest | use the icon of a similar distro if yours isn't recognized | boolean |
+| Variable | Description                 | Type  |
+| -------- | --------------------------- | ----- |
+| bg_color | background color of os item | color |
+| color    | color of os item            | color |
 
 ## prompt_char
 

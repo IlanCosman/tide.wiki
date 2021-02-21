@@ -5,7 +5,7 @@ Creating a custom item for Tide is pretty simple:
     ```fish
     function _tide_item_example
         set_color yellow
-        echo 'Hellow world!'
+        echo 'Hello world!'
     end
     ```
 

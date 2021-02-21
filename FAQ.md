@@ -8,5 +8,4 @@ Use `status is-interactive` to test for interactivity.
 
 ## I'm having font troubles
 
-Font problems are almost never a bug in Tide.
-Please ensure you have a nerd font installed and **enabled** in your terminal before submitting an issue.
+Font problems are almost never a bug in Tide. Ensure you have a nerd font installed and ***enabled*** in your terminal before opening an issue.

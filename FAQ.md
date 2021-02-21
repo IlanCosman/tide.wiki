@@ -1,8 +1,12 @@
 ### Tide prints errors every time I press enter
 
-- If you're doing anything interactive in your `config.fish`, make sure you're using `status is-interactive`.
+- One common reason is that you are doing things meant only for interactive shells in your `config.fish`.
+
+  Tide spawns new shells in the background. These shells will load your `config.fish`,
+  which can cause problems if you have anything that's meant only for interactive shells in there.
+  Use `status is-interactive` to test for interactivity.
 
 ### I'm having font troubles
 
-- Font issues are almost never a bug in Tide.
-  Please make sure you have a nerd font *installed and enabled* in your terminal before submitting an issue.
+- Font problems are almost never a bug in Tide.
+  Please ensure you have a nerd font installed and **enabled** in your terminal before submitting an issue.

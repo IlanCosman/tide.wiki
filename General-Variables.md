@@ -2,14 +2,14 @@
 | -------------------------------- | ------------------------------------- | ------- |
 | tide_print_newline_before_prompt | print an empty line before the prompt | boolean |
 
-## prompt_connection
+### prompt_connection
 
 | Variable | Description                                                           | Type   |
 | -------- | --------------------------------------------------------------------- | ------ |
 | color    | color of prompt connection                                            | color  |
 | icon     | repeated symbol that spans gap between left and right sides of prompt | string |
 
-## left_prompt
+### left_prompt
 
 | Variable                        | Description                                               | Type    |
 | ------------------------------- | --------------------------------------------------------- | ------- |
@@ -23,7 +23,7 @@
 | prefix                          | string to put before the left prompt                      | string  |
 | suffix                          | string to put after the left prompt                       | string  |
 
-## right_prompt
+### right_prompt
 
 | Variable                        | Description                                               | Type    |
 | ------------------------------- | --------------------------------------------------------- | ------- |

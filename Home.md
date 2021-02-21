@@ -1,7 +1,7 @@
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/IlanCosman/tide-resources/main/images/logo.svg"
+  src="https://raw.githubusercontent.com/IlanCosman/tide/assets/images/logo.svg"
   alt="logo.svg"
   width="61.8%"
 />

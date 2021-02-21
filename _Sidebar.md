@@ -1,4 +1,4 @@
 - [Configuration](#Configuration.md)
-    - [General Variables](General-Variables.md)
-    - [Items](Items.md)
-    - [Custom Items](Custom-Items.md)
+  - [General Variables](General-Variables.md)
+  - [Items](Items.md)
+  - [Custom Items](Custom-Items.md)

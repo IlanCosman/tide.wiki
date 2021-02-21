@@ -1,14 +1,4 @@
-<div align="center">
-
-<img
-  src="https://raw.githubusercontent.com/IlanCosman/tide/assets/images/logo.svg"
-  alt="logo.svg"
-  width="61.8%"
-/>
-
-</div>
-
-Welcome to the Tide wiki!
+# Welcome to the Tide wiki!
 
 In the spirit of open source, edits to the wiki are permitted without write access to the main repository.
 

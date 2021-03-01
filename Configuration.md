@@ -208,10 +208,9 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 
 ## virtual_env
 
-| Variable     | Description                                                                                                                            | Type   |
-| ------------ | -------------------------------------------------------------------------------------------------------------------------------------- | ------ |
-| color        | color of virtual_env item                                                                                                              | color  |
-| display_mode | Options are venvName and projectName. venvName is the virtual env directory, most often .venv. projectName is the directory above that | string |
-| icon         | icon to display in front of virtual_env item                                                                                           | string |
+| Variable | Description                                  | Type   |
+| -------- | -------------------------------------------- | ------ |
+| color    | color of virtual_env item                    | color  |
+| icon     | icon to display in front of virtual_env item | string |
 
 [`set_color`]: https://fishshell.com/docs/current/cmds/set_color.html

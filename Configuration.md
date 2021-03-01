@@ -65,6 +65,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 
 | Item                          | Description                       |
 | ----------------------------- | --------------------------------- |
+| [chruby](#chruby)             | ruby version number using chruby  |
 | [cmd_duration](#cmd_duration) | duration of the last run command  |
 | [context](#context)           | user@hostname in ssh or root      |
 | [git](#git)                   | git repository status             |
@@ -79,6 +80,14 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | [vi_mode](#vi_mode)           | vi bind mode display              |
 | [virtual_env](#virtual_env)   | python virtual environment        |
 | newline                       | new line                          |
+
+## chruby
+
+| Variable        | Description                                | Type    |
+| --------------- | -------------------------------------------| ------- |
+| bg_color        | background color of chruby item            | color   |
+| color           | color of chruby item                       | color   |
+| icon            | icon to display next to the chruby version | string  |
 
 ## cmd_duration
 

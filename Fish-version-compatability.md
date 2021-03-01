@@ -1,0 +1,18 @@
+**Only the latest version of Fish running the latest version of Tide will be supported by this project**
+
+Firstly, there's rarely any reason to not be running the latest version of Fish.
+
+- If you're on macOS, brew should always have the latest version.
+- If you're using a rolling release distro like Arch, you already have the latest version.
+- If you're using a Debian-based distro, the [official Fish PPA][] always has the latest version.
+
+If for some reason you can't use the latest version of Fish, consult this table to see which Tide version you can use.
+
+To install a specific tide version, for example v4.1.1, you would run `fisher install ilancosman/tide@v4.1.1`.
+
+| Fish version  | Latest compatible Tide version |
+| ------------- | ------------------------------ |
+| 3.2.0         | Current                        |
+| 3.1.0 - 3.1.2 | v4.1.1                         |
+
+[official fish ppa]: https://launchpad.net/~fish-shell/+archive/ubuntu/release-3

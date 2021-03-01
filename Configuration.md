@@ -83,11 +83,11 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 
 ## chruby
 
-| Variable        | Description                                | Type    |
-| --------------- | -------------------------------------------| ------- |
-| bg_color        | background color of chruby item            | color   |
-| color           | color of chruby item                       | color   |
-| icon            | icon to display next to the chruby version | string  |
+| Variable | Description                                | Type   |
+| -------- | ------------------------------------------ | ------ |
+| bg_color | background color of chruby item            | color  |
+| color    | color of chruby item                       | color  |
+| icon     | icon to display next to the chruby version | string |
 
 ## cmd_duration
 

@@ -1,6 +1,6 @@
 **Only the latest version of Fish running the latest version of Tide will be supported by this project**
 
-Firstly, there's rarely any reason to not be running the latest version of Fish.
+Note that there's rarely any reason to not be running the latest version of Fish.
 
 - If you're on macOS, brew should always have the latest version.
 - If you're using a rolling release distro like Arch, you already have the latest version.

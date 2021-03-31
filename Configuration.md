@@ -173,20 +173,20 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 
 ## rust
 
-| Variable        | Description                                                 | Type    |
-| --------------- | ----------------------------------------------------------- | ------- |
-| bg_color        | background color of rust item                               | color   |
-| color           | color of rust item                                          | color   |
-| icon            | icon to display next to the rust version                    | string  |
+| Variable | Description                              | Type   |
+| -------- | ---------------------------------------- | ------ |
+| bg_color | background color of rust item            | color  |
+| color    | color of rust item                       | color  |
+| icon     | icon to display next to the rust version | string |
 
 ## status
 
-| Variable       | Description                                                     | Type    |
-| -------------- | --------------------------------------------------------------- | ------- |
-| failure_color  | color of failed status                                          | color   |
-| failure_icon   | symbol to display when the last command failed >1               | string  |
-| success_color  | color of successful status                                      | color   |
-| success_icon   | symbol to display when the last command in a pipeline succeeded | string  |
+| Variable      | Description                                                     | Type   |
+| ------------- | --------------------------------------------------------------- | ------ |
+| failure_color | color of failed status                                          | color  |
+| failure_icon  | symbol to display when the last command failed >1               | string |
+| success_color | color of successful status                                      | color  |
+| success_icon  | symbol to display when the last command in a pipeline succeeded | string |
 
 ## time
 

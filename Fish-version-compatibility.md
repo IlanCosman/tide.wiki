@@ -12,7 +12,8 @@ To install a specific tide version, for example, v4.1.1, you would run `fisher i
 
 | Fish version  | Latest compatible Tide version |
 | ------------- | ------------------------------ |
-| 3.2.0         | Current                        |
+| 3.2.1         | Current                        |
+| 3.2.0         | v4.2.0                         |
 | 3.1.0 - 3.1.2 | v4.1.1                         |
 
 [official fish ppa]: https://launchpad.net/~fish-shell/+archive/ubuntu/release-3

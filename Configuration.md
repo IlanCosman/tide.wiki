@@ -117,9 +117,9 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | -------------- | ------------------------------------------------------ | ------- |
 | always_display | display context when not in SSH or root user           | boolean |
 | bg_color       | background color of the context item                   | color   |
-| default_color  | color of the context item when not in SSH or root user | color   |
-| root_color     | color of the context item when the user is root        | color   |
-| ssh_color      | color of the context item when in SSH                  | color   |
+| color_default  | color of the context item when not in SSH or root user | color   |
+| color_root     | color of the context item when the user is root        | color   |
+| color_ssh      | color of the context item when in SSH                  | color   |
 
 ## git
 

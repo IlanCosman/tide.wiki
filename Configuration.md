@@ -83,16 +83,15 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 
 ## character
 
-| Variable        | Description                                            | Type   |
-| --------------- | ------------------------------------------------------ | ------ |
-| bg_color        | background color of character item                     | color  |
-| failure_color   | color when the last command exited with a code >0      | color  |
-| icon            | icon for character to display                          | string |
-| success_color   | color when the last command completed with a code of 0 | color  |
-| vi_default_icon | vi default bind mode icon                              | string |
-| vi_insert_icon  | vi insert bind mode icon                               | string |
-| vi_replace_icon | vi replace bind mode icon                              | string |
-| vi_visual_icon  | vi visual bind mode icon                               | string |
+| Variable        | Description                                                | Type   |
+| --------------- | ---------------------------------------------------------- | ------ |
+| bg_color        | background color of character item                         | color  |
+| color           | color when last command completed with exit code 0         | color  |
+| color_failure   | color when last command exited with exit code >0           | color  |
+| icon            | icon for when using normal binding or insert in vi binding | string |
+| vi_icon_default | vi default bind mode icon                                  | string |
+| vi_icon_replace | vi replace bind mode icon                                  | string |
+| vi_icon_visual  | vi visual bind mode icon                                   | string |
 
 ## chruby
 

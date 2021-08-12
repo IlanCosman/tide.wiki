@@ -1,3 +1,5 @@
+# This page is not yet up to date for version 5.0
+
 Creating a custom item for Tide is pretty simple:
 
 1. Write your item with a particular naming scheme: `_tide_item_<ITEM NAME>`.

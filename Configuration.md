@@ -1,3 +1,5 @@
+# This page is not yet up to date for version 5.0
+
 The following sections contain tables of variable names, their descriptions, and their types, organized alphabetically.
 
 | Type    | Description                                |

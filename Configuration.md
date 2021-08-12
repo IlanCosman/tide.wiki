@@ -24,38 +24,32 @@ You can modify variables using `set --universal` from the command line or `set -
 | -------------------------------------- | --------------------------------------------------------------------------------------------- | ------- |
 | add_newline_before                     | print an empty line before the prompt                                                         | boolean |
 | tide_prompt_color_frame_and_connection | color of frame and prompt connection                                                          | color   |
-| tide_prompt_color_separator_same_color | color of the seperator between items with the same background color                           | color   |
+| tide_prompt_color_separator_same_color | color of the separator between items with the same background color                           | color   |
 | tide_prompt_icon_connection            | repeated symbol that spans gap between left and right sides of prompt                         | string  |
 | tide_prompt_min_cols                   | if using one-line prompt, Tide attempts to have at least this many columns for you to type in | integer |
 | tide_prompt_pad_items                  | if true, add a space before and after each item                                               | boolean |
 
 ### left_prompt
 
-| Variable                        | Description                                               | Type    |
-| ------------------------------- | --------------------------------------------------------- | ------- |
-| frame_color                     | color of the left prompt frame                            | color   |
-| frame_enabled                   | display the left prompt frame                             | boolean |
-| item_separator_diff_color       | string to separate items with different background colors | string  |
-| item_separator_same_color       | string to separate items with the same background color   | string  |
-| item_separator_same_color_color | color of the item_separator_same_color                    | color   |
-| items                           | order of items to print in the left prompt                | list    |
-| pad_items                       | add spaces to the ends of each item                       | boolean |
-| prefix                          | string to put before the left prompt                      | string  |
-| suffix                          | string to put after the left prompt                       | string  |
+| Variable             | Description                                               | Type    |
+| -------------------- | --------------------------------------------------------- | ------- |
+| frame_enabled        | display the left prompt frame                             | boolean |
+| items                | order of items to print in the left prompt                | list    |
+| prefix               | string to put at the beginning the left prompt            | string  |
+| separator_diff_color | string to separate items with different background colors | string  |
+| separator_same_color | string to separate items with the same background color   | string  |
+| suffix               | string to put at the end of the left prompt               | string  |
 
 ### right_prompt
 
-| Variable                        | Description                                               | Type    |
-| ------------------------------- | --------------------------------------------------------- | ------- |
-| frame_color                     | color of the right prompt frame                           | color   |
-| frame_enabled                   | display the right prompt frame                            | boolean |
-| item_separator_diff_color       | string to separate items with different background colors | string  |
-| item_separator_same_color       | string to separate items with the same background color   | string  |
-| item_separator_same_color_color | color of the item_separator_same_color                    | color   |
-| items                           | order of items to print in the right prompt               | list    |
-| pad_items                       | add spaces to the ends of each item                       | boolean |
-| prefix                          | string to put before the right prompt                     | string  |
-| suffix                          | string to put after the right prompt                      | string  |
+| Variable             | Description                                               | Type    |
+| -------------------- | --------------------------------------------------------- | ------- |
+| frame_enabled        | display the right prompt frame                            | boolean |
+| items                | order of items to print in the right prompt               | list    |
+| prefix               | string to put at the beginning the right prompt           | string  |
+| separator_diff_color | string to separate items with different background colors | string  |
+| separator_same_color | string to separate items with the same background color   | string  |
+| suffix               | string to put at the end of the right prompt              | string  |
 
 ## Items
 

@@ -182,9 +182,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 
 ## shlvl
 
-Note:
-- This module is only available in the unreleased v5.0.
-- This module is not enabled by default.
+Note: this module is disabled by default.
 
 | Variable  | Description                                              | Type    |
 | --------- | -------------------------------------------------------- | ------- |

@@ -70,7 +70,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | [context](#context)           | user@hostname in ssh or root      |
 | [git](#git)                   | git repository status             |
 | [jobs](#jobs)                 | presence of background jobs       |
-| [nvm](#nvm)                   | node version manager              |
+| [node](#node)                 | node version number               |
 | [os](#os)                     | current operating system          |
 | [prompt_char](#prompt_char)   | prompt symbol; turns red on error |
 | [pwd](#pwd)                   | current directory                 |
@@ -132,13 +132,13 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | icon     | string to display when there are background jobs | string  |
 | verbose  | print number of jobs                             | boolean |
 
-## nvm
+## node
 
-| Variable | Description                  | Type   |
-| -------- | ---------------------------- | ------ |
-| bg_color | background color of nvm item | color  |
-| color    | color of nvm item            | color  |
-| icon     | icon for the nvm item        | string |
+| Variable | Description                   | Type   |
+| -------- | ----------------------------- | ------ |
+| bg_color | background color of node item | color  |
+| color    | color of node item            | color  |
+| icon     | icon for the node item        | string |
 
 ## os
 

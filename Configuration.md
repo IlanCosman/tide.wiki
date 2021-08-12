@@ -18,16 +18,16 @@ You can modify variables using `set --universal` from the command line or `set -
 
 ## Prompt Variables
 
-| Variable                         | Description                           | Type    |
-| -------------------------------- | ------------------------------------- | ------- |
-| tide_print_newline_before_prompt | print an empty line before the prompt | boolean |
+### prompt
 
-### prompt_connection
-
-| Variable | Description                                                           | Type   |
-| -------- | --------------------------------------------------------------------- | ------ |
-| color    | color of prompt connection                                            | color  |
-| icon     | repeated symbol that spans gap between left and right sides of prompt | string |
+| Variable                               | Description                                                                                   | Type    |
+| -------------------------------------- | --------------------------------------------------------------------------------------------- | ------- |
+| add_newline_before                     | print an empty line before the prompt                                                         | boolean |
+| tide_prompt_color_frame_and_connection | color of frame and prompt connection                                                          | color   |
+| tide_prompt_color_separator_same_color | color of the seperator between items with the same background color                           | color   |
+| tide_prompt_icon_connection            | repeated symbol that spans gap between left and right sides of prompt                         | string  |
+| tide_prompt_min_cols                   | if using one-line prompt, Tide attempts to have at least this many columns for you to type in | integer |
+| tide_prompt_pad_items                  | if true, add a space before and after each item                                               | boolean |
 
 ### left_prompt
 

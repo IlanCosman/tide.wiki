@@ -108,6 +108,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | bg_color  | background color of the cmd_duration item                          | color   |
 | color     | color of the cmd_duration item                                     | color   |
 | decimals  | number of decimals to display after the seconds place              | integer |
+| icon      | icon for the cmd_duration item                                     | string  |
 | threshold | number of milliseconds that duration must exceed to produce output | integer |
 
 ## context

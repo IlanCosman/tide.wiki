@@ -230,10 +230,11 @@ Note: this module is disabled by default.
 
 ## time
 
-| Variable | Description         | Type   |
-| -------- | ------------------- | ------ |
-| color    | color of time item  | color  |
-| format   | format of time item | string |
+| Variable | Description                                 | Type   |
+| -------- | ------------------------------------------- | ------ |
+| bg_color | background color of time item               | color  |
+| color    | color of time item                          | color  |
+| format   | format of time item. Uses `date` formatting | string |
 
 ## vi_mode
 

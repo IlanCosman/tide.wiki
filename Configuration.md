@@ -240,18 +240,15 @@ Note: this module is disabled by default.
 
 | Variable         | Description                        | Type   |
 | ---------------- | ---------------------------------- | ------ |
-| default_bg_color | default bind mode background color | color  |
-| default_color    | default bind mode color            | color  |
-| default_icon     | default bind mode icon             | string |
-| insert_bg_color  | insert bind mode background color  | color  |
-| insert_color     | insert bind mode color             | color  |
-| insert_icon      | insert bind mode icon              | string |
-| replace_bg_color | replace bind mode background color | color  |
-| replace_color    | replace bind mode color            | color  |
-| replace_icon     | replace bind mode icon             | string |
-| visual_bg_color  | visual bind mode background color  | color  |
-| visual_color     | visual bind mode color             | color  |
-| visual_icon      | visual bind mode icon              | string |
+| bg_color_default | default bind mode background color | color  |
+| color_default    | default bind mode color            | color  |
+| icon_default     | default bind mode icon             | string |
+| bg_color_replace | replace bind mode background color | color  |
+| color_replace    | replace bind mode color            | color  |
+| icon_replace     | replace bind mode icon             | string |
+| bg_color_visual  | visual bind mode background color  | color  |
+| color_visual     | visual bind mode color             | color  |
+| icon_visual      | visual bind mode icon              | string |
 
 ## virtual_env
 

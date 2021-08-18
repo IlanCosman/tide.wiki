@@ -8,11 +8,10 @@ The following sections contain tables of variable names, their descriptions, and
 | list    | collection of other types                  |
 | string  | sequence of characters                     |
 
-Variables in these sections will be denoted as `foo_bar` but will actually be `tide_<INSERT HEADER>_foo_bar`.
-
-You can take a look at the default configurations in `~/.config/fish/functions/tide/configure/configs` for inspiration.
-
-You can modify variables using `set --universal` from the command line or `set --global` in your `config.fish` file.
+- Variables in these sections will be denoted as `foo_bar` but will actually be `tide_<INSERT HEADER>_foo_bar`.
+- You can take a look at the default configurations in `~/.config/fish/functions/tide/configure/configs` for inspiration.
+- Modify variables using `set --universal` from the command line or `set --global` in your `config.fish` file.
+- Use the sidebar to find the item you're looking for quickly
 
 ## Prompt Variables
 

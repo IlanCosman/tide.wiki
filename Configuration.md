@@ -254,6 +254,7 @@ Note: this module is disabled by default.
 
 | Variable | Description                                  | Type   |
 | -------- | -------------------------------------------- | ------ |
+| bg_color | background color of virtual_env item         | color  |
 | color    | color of virtual_env item                    | color  |
 | icon     | icon to display in front of virtual_env item | string |
 

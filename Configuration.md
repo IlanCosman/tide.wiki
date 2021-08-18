@@ -140,14 +140,19 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 
 ## go
 
+| Variable | Description                 | Type   |
+| -------- | --------------------------- | ------ |
+| bg_color | background color of go item | color  |
+| color    | color of go item            | color  |
+| icon     | go icon                     | string |
+
 ## jobs
 
-| Variable | Description                                      | Type    |
-| -------- | ------------------------------------------------ | ------- |
-| bg_color | background color of jobs item                    | color   |
-| color    | color of jobs item                               | color   |
-| icon     | string to display when there are background jobs | string  |
-| verbose  | print number of jobs                             | boolean |
+| Variable | Description                                      | Type   |
+| -------- | ------------------------------------------------ | ------ |
+| bg_color | background color of jobs item                    | color  |
+| color    | color of jobs item                               | color  |
+| icon     | string to display when there are background jobs | string |
 
 ## kubectl
 

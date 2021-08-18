@@ -79,7 +79,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | [virtual_env](#virtual_env)   | python virtual environment           |
 | newline                       | new line                             |
 
-## character
+### character
 
 | Variable        | Description                                                | Type   |
 | --------------- | ---------------------------------------------------------- | ------ |
@@ -91,7 +91,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | vi_icon_replace | vi replace bind mode icon                                  | string |
 | vi_icon_visual  | vi visual bind mode icon                                   | string |
 
-## chruby
+### chruby
 
 | Variable | Description                                | Type   |
 | -------- | ------------------------------------------ | ------ |
@@ -99,7 +99,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | color    | color of chruby item                       | color  |
 | icon     | icon to display next to the chruby version | string |
 
-## cmd_duration
+### cmd_duration
 
 | Variable  | Description                                                        | Type    |
 | --------- | ------------------------------------------------------------------ | ------- |
@@ -109,7 +109,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | icon      | icon for the cmd_duration item                                     | string  |
 | threshold | number of milliseconds that duration must exceed to produce output | integer |
 
-## context
+### context
 
 | Variable       | Description                                            | Type    |
 | -------------- | ------------------------------------------------------ | ------- |
@@ -119,7 +119,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | color_root     | color of the context item when the user is root        | color   |
 | color_ssh      | color of the context item when in SSH                  | color   |
 
-## git
+### git
 
 | Variable          | Description                                                            | Type   |
 | ----------------- | ---------------------------------------------------------------------- | ------ |
@@ -136,7 +136,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | color_upstream    | color of upstream behind/ahead numbers                                 | color  |
 | icon              | icon of the git item, colored same as branch                           | string |
 
-## go
+### go
 
 | Variable | Description                 | Type   |
 | -------- | --------------------------- | ------ |
@@ -144,7 +144,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | color    | color of go item            | color  |
 | icon     | go icon                     | string |
 
-## jobs
+### jobs
 
 | Variable | Description                                      | Type   |
 | -------- | ------------------------------------------------ | ------ |
@@ -152,7 +152,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | color    | color of jobs item                               | color  |
 | icon     | string to display when there are background jobs | string |
 
-## kubectl
+### kubectl
 
 | Variable | Description                      | Type   |
 | -------- | -------------------------------- | ------ |
@@ -160,7 +160,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | color    | color of kubectl item            | color  |
 | icon     | icon for the kubectl item        | string |
 
-## node
+### node
 
 | Variable | Description                   | Type   |
 | -------- | ----------------------------- | ------ |
@@ -168,14 +168,14 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | color    | color of node item            | color  |
 | icon     | icon for the node item        | string |
 
-## os
+### os
 
 | Variable | Description                 | Type  |
 | -------- | --------------------------- | ----- |
 | bg_color | background color of os item | color |
 | color    | color of os item            | color |
 
-## php
+### php
 
 | Variable | Description                  | Type   |
 | -------- | ---------------------------- | ------ |
@@ -183,7 +183,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | color    | color of php item            | color  |
 | icon     | icon for the php item        | string |
 
-## pwd
+### pwd
 
 | Variable             | Description                                                                                    | Type   |
 | -------------------- | ---------------------------------------------------------------------------------------------- | ------ |
@@ -196,7 +196,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | icon_unwritable      | icon when the directory is not writable by the user                                            | string |
 | markers              | if a directory contains any of these files/directories, it will be anchored                    | list   |
 
-## rustc
+### rustc
 
 | Variable | Description                              | Type   |
 | -------- | ---------------------------------------- | ------ |
@@ -204,7 +204,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | color    | color of rust item                       | color  |
 | icon     | icon to display next to the rust version | string |
 
-## shlvl
+### shlvl
 
 Note: this module is disabled by default.
 
@@ -215,7 +215,7 @@ Note: this module is disabled by default.
 | icon      | icon to display next to the shlvl number                 | string  |
 | threshold | threshold of showing shlvl item. The default value is 1. | integer |
 
-## status
+### status
 
 | Variable         | Description                         | Type   |
 | ---------------- | ----------------------------------- | ------ |
@@ -226,7 +226,7 @@ Note: this module is disabled by default.
 | icon             | icon when `$status` = 0             | string |
 | icon_failure     | icon when `$status` > 0             | string |
 
-## time
+### time
 
 | Variable | Description                                 | Type   |
 | -------- | ------------------------------------------- | ------ |
@@ -234,7 +234,7 @@ Note: this module is disabled by default.
 | color    | color of time item                          | color  |
 | format   | format of time item. Uses `date` formatting | string |
 
-## vi_mode
+### vi_mode
 
 | Variable         | Description                        | Type   |
 | ---------------- | ---------------------------------- | ------ |
@@ -248,7 +248,7 @@ Note: this module is disabled by default.
 | color_visual     | visual bind mode color             | color  |
 | icon_visual      | visual bind mode icon              | string |
 
-## virtual_env
+### virtual_env
 
 | Variable | Description                                  | Type   |
 | -------- | -------------------------------------------- | ------ |

@@ -177,6 +177,14 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | bg_color | background color of os item | color |
 | color    | color of os item            | color |
 
+## php
+
+| Variable | Description                  | Type   |
+| -------- | ---------------------------- | ------ |
+| bg_color | background color of php item | color  |
+| color    | color of php item            | color  |
+| icon     | icon for the php item        | string |
+
 ## pwd
 
 | Variable             | Description                                                                                    | Type    |

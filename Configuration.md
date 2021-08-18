@@ -156,6 +156,12 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 
 ## kubectl
 
+| Variable | Description                      | Type   |
+| -------- | -------------------------------- | ------ |
+| bg_color | background color of kubectl item | color  |
+| color    | color of kubectl item            | color  |
+| icon     | icon for the kubectl item        | string |
+
 ## node
 
 | Variable | Description                   | Type   |

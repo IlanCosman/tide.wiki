@@ -1,3 +1,5 @@
+# foo
+
 The following sections contain tables of variable names, their descriptions, and their types, organized alphabetically.
 
 | Type    | Description                                |

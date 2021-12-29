@@ -7,6 +7,7 @@
    function _tide_item_example
       _tide_print_item example 'Hello World!'
    end
+   funcsave # save it to ~/.config/fish/functions
    ```
 
 2. Color your item by setting some variables:
@@ -14,6 +15,12 @@
    ```fish
    set -U tide_example_color yellow
    set -U tide_example_bg_color normal
+   ```
+
+3. Add it to your prompt (only append once)
+   ```fish
+   echo $tide_right_prompt_items
+   set --append tide_right_prompt_items example
    ```
 
 You can also use hex colors, without the typical leading `#`:
@@ -31,6 +38,7 @@ You can also use hex colors, without the typical leading `#`:
       # print item     with this name  and this icon          given by this command substitution
       _tide_print_item example2        $tide_example2_icon' ' (some_command --version | string split ' ')[2]
    end
+   funcsave # save it to ~/.config/fish/functions
    ```
 
 2. As before, color your item by setting some variables.
@@ -41,5 +49,13 @@ You can also use hex colors, without the typical leading `#`:
    ```
 
 3. Set a corresponding icon for the item
+
    ```fish
    set -U tide_example2_icon ''
+
+4. Finally, add it to your prompt
+
+   ```fish
+   echo $tide_right_prompt_items
+   set --append tide_right_prompt_items example
+   ```

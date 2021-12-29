@@ -17,18 +17,19 @@
    set -U tide_example_bg_color normal
    ```
 
-3. Add it to your prompt (only append once)
-   ```fish
-   echo $tide_right_prompt_items
-   set --append tide_right_prompt_items example
-   ```
-
 You can also use hex colors, without the typical leading `#`:
 
    ```fish
    set -U tide_example_color CCFF00
    set -U tide_example_bg_color 000000
    ```
+
+3. Add it to your prompt (only append once)
+   ```fish
+   echo $tide_right_prompt_items
+   set --append tide_right_prompt_items example
+   ```
+
 
 ## Advanced
 1. Again, use the tide item naming scheme: `_tide_item_<ITEM NAME>`.

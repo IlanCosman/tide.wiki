@@ -4,8 +4,8 @@
 
    ```fish
    function _tide_item_example
-      # print item         with this name     and this icon            with this text
-      _tide_print_item     example            $tide_example_icon' '    (some_command --version | string split ' ')[2]
+      # print item       with this name   and this icon           with this text
+      _tide_print_item   example          $tide_example_icon' '   (some_command --version | string split ' ')[2]
    end
    funcsave _tide_item_example
    ```

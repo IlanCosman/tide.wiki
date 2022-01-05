@@ -7,7 +7,7 @@
       # print item       with this name   and this icon           with this text
       _tide_print_item   example          $tide_example_icon' '   (some_command --version | string split ' ')[2]
    end
-   funcsave _tide_item_example
+   funcsave _tide_item_example # Save it to ~/.config/fish/functions
    ```
 
 2. Color your item by setting some variables. Again, notice the naming scheme.

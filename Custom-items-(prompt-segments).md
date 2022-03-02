@@ -32,7 +32,7 @@
 
 5. If you've gotten this far, and your item is working, Create a Pull Request!
 
-- Add your new function to `/functions/tide/configure/_tide_item_{your item name}.fish`
+- Add your new function to `/functions/_tide_item_{your item name}.fish`
 - Add the variables for colors and icons to all the files in `/functions/tide/configure/configs`
 - Add a test to `/tests`
 - `make` sure everything is working. You may have to uninstall tide if you've previously installed it using fisher.

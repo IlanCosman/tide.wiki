@@ -1,1 +1,1 @@
-### Welcome to the Tide wiki!
+**Welcome to the Tide wiki!**

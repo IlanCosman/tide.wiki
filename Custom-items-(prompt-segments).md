@@ -1,5 +1,3 @@
-# Custom Items
-
 1. Use the tide item naming scheme: `_tide_item_<ITEM NAME>`.
 
    ```fish

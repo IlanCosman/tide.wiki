@@ -1,5 +1,3 @@
-# What do the git icons mean?
-
 Say your git status looks like this:
 
 ```text

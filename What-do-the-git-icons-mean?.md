@@ -9,7 +9,7 @@ feature merge ⇣1 ⇡2 *3 ~4 +5 !6 ?7
 | Symbol    | Meaning                               |
 | --------- | ------------------------------------- |
 | `feature` | current branch                        |
-| `merge`   | repository state                      |
+| `merge`   | repository state (ongoing actions)    |
 | `⇣1`      | this many commits behind the remote   |
 | `⇡2`      | this many commits ahead of the remote |
 | `*3`      | this many stashes                     |

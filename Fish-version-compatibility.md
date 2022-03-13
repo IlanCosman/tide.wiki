@@ -1,4 +1,4 @@
-**Only the latest version of Fish running the latest version of Tide will be supported by this project**
+**Only the latest version of Fish running the latest version of Tide will be supported by this project.**
 
 Note that there's rarely any reason to not be running the latest version of Fish.
 

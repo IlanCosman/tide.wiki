@@ -56,33 +56,34 @@ These can be added to `tide_left_prompt_items` or `tide_right_prompt_items`. For
 set --universal tide_left_prompt_items context $tide_left_prompt_items
 ```
 
-| Item                          | Description                          |
-| ----------------------------- | ------------------------------------ |
-| [aws](#aws)                   | aws profile/region                   |
-| [character](#character)       | prompt symbol; turns red on error    |
-| [chruby](#chruby)             | ruby version number using chruby     |
-| [cmd_duration](#cmd_duration) | duration of the last run command     |
-| [context](#context)           | user@hostname in ssh or root         |
-| [docker](#docker)             | docker context                       |
-| [git](#git)                   | git repository status                |
-| [go](#go)                     | go version                           |
-| [java](#java)                 | java version                         |
-| [jobs](#jobs)                 | presence of background jobs          |
-| [kubectl](#kubectl)           | current kubernetes cluster/namespace |
-| [node](#node)                 | node version number                  |
-| [os](#os)                     | current operating system             |
-| [php](#php)                   | php version                          |
-| [private_mode](#private_mode) | whether fish is private or not       |
-| [pwd](#pwd)                   | current directory                    |
-| [rustc](#rustc)               | rustc version                        |
-| [shlvl](#shlvl)               | current level of nested shells       |
-| [status](#status)             | exit code of the last command        |
-| [terraform](#terraform)       | terraform workspace                  |
-| [time](#time)                 | current time                         |
-| [toolbox](#toolbox)           | whether we are in a toolbox          |
-| [vi_mode](#vi_mode)           | vi bind mode display                 |
-| [virtual_env](#virtual_env)   | python virtual environment           |
-| newline                       | new line                             |
+| Item                          | Description                              |
+| ----------------------------- | ---------------------------------------- |
+| [aws](#aws)                   | aws profile/region                       |
+| [character](#character)       | prompt symbol; turns red on error        |
+| [chruby](#chruby)             | ruby version number using chruby         |
+| [cmd_duration](#cmd_duration) | duration of the last run command         |
+| [context](#context)           | user@hostname in ssh or root             |
+| [docker](#docker)             | docker context                           |
+| [git](#git)                   | git repository status                    |
+| [go](#go)                     | go version                               |
+| [java](#java)                 | java version                             |
+| [jobs](#jobs)                 | presence of background jobs              |
+| [kubectl](#kubectl)           | current kubernetes cluster/namespace     |
+| [nix_shell](#nix_shell)       | whether the current shell is a nix shell |
+| [node](#node)                 | node version number                      |
+| [os](#os)                     | current operating system                 |
+| [php](#php)                   | php version                              |
+| [private_mode](#private_mode) | whether fish is private or not           |
+| [pwd](#pwd)                   | current directory                        |
+| [rustc](#rustc)               | rustc version                            |
+| [shlvl](#shlvl)               | current level of nested shells           |
+| [status](#status)             | exit code of the last command            |
+| [terraform](#terraform)       | terraform workspace                      |
+| [time](#time)                 | current time                             |
+| [toolbox](#toolbox)           | whether we are in a toolbox              |
+| [vi_mode](#vi_mode)           | vi bind mode display                     |
+| [virtual_env](#virtual_env)   | python virtual environment               |
+| newline                       | new line                                 |
 
 ### aws
 
@@ -188,6 +189,14 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | bg_color | background color of kubectl item | color  |
 | color    | color of kubectl item            | color  |
 | icon     | icon for the kubectl item        | string |
+
+### nix_shell
+
+| Variable | Description                        | Type   |
+| -------- | ---------------------------------- | ------ |
+| bg_color | background color of nix_shell item | color  |
+| color    | color of nix_shell item            | color  |
+| icon     | icon for the nix_shell item        | string |
 
 ### node
 

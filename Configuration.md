@@ -83,7 +83,6 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | [toolbox](#toolbox)           | whether we are in a toolbox              |
 | [vi_mode](#vi_mode)           | vi bind mode display                     |
 | [virtual_env](#virtual_env)   | python virtual environment               |
-| [proxy](#proxy)               | command line proxy environment           |
 | newline                       | new line                                 |
 
 ### aws
@@ -327,13 +326,5 @@ Note: this module is disabled by default.
 | bg_color | background color of virtual_env item         | color  |
 | color    | color of virtual_env item                    | color  |
 | icon     | icon to display in front of virtual_env item | string |
-
-### proxy
-
-| Variable | Description                                 | Type   |
-| -------- | ------------------------------------------- | ------ |
-| bg_color | background color of proxy icon              | color  |
-| color    | color of proxy icon                         | color  |
-| icon     | icon to display if proxy environment set    | string |
 
 [`set_color`]: https://fishshell.com/docs/current/cmds/set_color.html

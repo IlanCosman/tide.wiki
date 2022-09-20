@@ -63,6 +63,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | [chruby](#chruby)             | ruby version number using chruby         |
 | [cmd_duration](#cmd_duration) | duration of the last run command         |
 | [context](#context)           | user@hostname in ssh or root             |
+| [crystal](#crystal)           | crystal language version                 |
 | [distrobox](#distrobox)       | whether we are in a distrobox            |
 | [docker](#docker)             | docker context                           |
 | [git](#git)                   | git repository status                    |

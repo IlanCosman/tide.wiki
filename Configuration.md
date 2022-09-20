@@ -63,6 +63,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | [chruby](#chruby)             | ruby version number using chruby         |
 | [cmd_duration](#cmd_duration) | duration of the last run command         |
 | [context](#context)           | user@hostname in ssh or root             |
+| [distrobox](#distrobox)       | whether we are in a distrobox            |
 | [docker](#docker)             | docker context                           |
 | [git](#git)                   | git repository status                    |
 | [go](#go)                     | go version                               |
@@ -140,6 +141,14 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | bg_color | background color of crystal item | color  |
 | color    | color of crystal item            | color  |
 | icon     | icon for the crystal item        | string |
+
+### distrobox
+
+| Variable | Description                                | Type   |
+| -------- | ------------------------------------------ | ------ |
+| bg_color | background color of distrobox item         | color  |
+| color    | color of distrobox item                    | color  |
+| icon     | icon to display next to the distrobox name | string |
 
 ### docker
 
@@ -299,11 +308,11 @@ Note: this module is disabled by default.
 
 ### toolbox
 
-| Variable | Description                                 | Type   |
-| -------- | ------------------------------------------- | ------ |
-| bg_color | background color of toolbox item            | color  |
-| color    | color of toolbox item                       | color  |
-| icon     | icon to display next to the toolbox version | string |
+| Variable | Description                              | Type   |
+| -------- | ---------------------------------------- | ------ |
+| bg_color | background color of toolbox item         | color  |
+| color    | color of toolbox item                    | color  |
+| icon     | icon to display next to the toolbox name | string |
 
 ### vi_mode
 

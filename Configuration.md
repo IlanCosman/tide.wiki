@@ -76,6 +76,7 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | [os](#os)                     | current operating system                 |
 | [php](#php)                   | php version                              |
 | [private_mode](#private_mode) | whether fish is private or not           |
+| [pulumi](#pulumi)             | pulumi stack                             |
 | [pwd](#pwd)                   | current directory                        |
 | [rustc](#rustc)               | rustc version                            |
 | [shlvl](#shlvl)               | current level of nested shells           |
@@ -247,6 +248,14 @@ set --universal tide_left_prompt_items context $tide_left_prompt_items
 | bg_color | background color of private_mode item | color  |
 | color    | color of private_mode item            | color  |
 | icon     | icon for the private_mode item        | string |
+
+### pulumi
+
+| Variable | Description                     | Type   |
+| -------- | ------------------------------- | ------ |
+| bg_color | background color of pulumi item | color  |
+| color    | color of pulumi item            | color  |
+| icon     | icon for the pulumi item        | string |
 
 ### pwd
 

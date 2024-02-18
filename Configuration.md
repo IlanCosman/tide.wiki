@@ -67,7 +67,7 @@ The default for `tide_right_prompt_items` is:
 - `context`
 - `jobs`
 - `direnv`
-- `bun`
+- `bun` _not yet released_
 - `node`
 - `python`
 - `rustc`
@@ -141,6 +141,16 @@ If an item version is _italicized_, it is for a version that may not have been r
 | `bg_color` | background color of AWS item            | `color` |
 | `color`    | `color` of AWS item                     | `color` |
 | `icon`     | icon to display next to the AWS version | `icon`  |
+
+### bun
+
+The `bun` item is not yet released and will be available in 6.2.0.
+
+| Variable   | Description                             | Type    |
+| ---------- | --------------------------------------- | ------- |
+| `bg_color` | background color of bun item            | `color` |
+| `color`    | `color` of bun item                     | `color` |
+| `icon`     | icon to display next to the bun version | `icon`  |
 
 ### character
 
@@ -359,7 +369,7 @@ The default `tide_pwd_markers` `list` is:
 - `CVS`
 - `Cargo.toml`
 - `build.zig`
-- `bun.lockb`
+- `bun.lockb` _not yet released_
 - `composer.json`
 - `go.mod`
 - `package.json`

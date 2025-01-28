@@ -251,7 +251,7 @@ show you `user@foo.bar.baz`, 1 would show you `user@foo`, and 0 would show you
 | `truncation_strategy` | git branch truncation strategy                                         | special   |         |
 
 The variable `tide_git_truncation_strategy` indicates which end branch names will be truncated from if they exceed
-`tide_git_branch_truncation_length`. The default is empty (`set tide_git_truncation_strategy`), which truncates the end of the branch name, leaving
+`tide_git_truncation_length`. The default is empty (`set tide_git_truncation_strategy`), which truncates the end of the branch name, leaving
 the beginning. If your branch names start with flow markers (`feature/`, `bug/`, etc.), you may want to set this to `l` to truncate the beginning of
 the branch name, leaving the end.
 

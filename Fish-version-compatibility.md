@@ -13,7 +13,7 @@ To install a specific Tide version, for example, v4.1.1, you would run `fisher i
 
 | Fish version    | Latest compatible Tide version |
 | --------------- | ------------------------------ |
-| 4.0.0 - Current | v6.2.0                         |
+| 4.0.0 - Current | v6.2.1                         |
 | 3.6.0 - 3.7.1   | v6.1.1                         |
 | 3.5.0 - 3.5.1   | v5.4.0                         |
 | 3.4.0 - 3.4.1   | v5.3.0                         |
